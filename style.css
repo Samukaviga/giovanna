@@ -1,0 +1,25 @@
+
+
+body {
+    font-family: "TikTok Sans", sans-serif;
+  font-optical-sizing: auto;
+  background-color: rgb(74, 153, 206);
+}
+
+.titulo-principal {
+    color: red;
+}
+
+.titulo-secundario {
+    color: blue;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 400px;
+}
+
+.container-secundario {
+    text-align: center;
+}
